@@ -69,6 +69,4 @@ int main() {
         // 輸出雙向距離總和
         cout << u_to_v_dist + v_to_u_dist << "\n";
     }
-
-    return 0;
 }
