@@ -8,8 +8,7 @@ using namespace std;
 // 返回一個 vector，其中包含了從 start_node 出發的距離
 vector<int> bfs(int start_node, int n, const vector<vector<int>>& adj) {
     // 初始化距離陣列，-1 代表不可達或未訪問
-    vector<int> dist(n, -1);
-    queue<int> q;
+    //vector<int> dist(n, -1);
 
     // 設定起點的距離為 0，並將其加入佇列
     dist[start_node] = 0;
@@ -68,5 +67,6 @@ int main() {
     } else {
         // 輸出雙向距離總和
         cout << u_to_v_dist + v_to_u_dist << "\n";
+        cout << "\n";
     }
 }
