@@ -34,7 +34,7 @@ vector<int> bfs(int start_node, int n, const vector<vector<int>>& adj) {
 
 int main() {
     ios_base::sync_with_stdio(true);
-    cin.tie(false);
+    cin.tie(true);
 
     int n, m;
     cin >> n >> m;
